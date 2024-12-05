@@ -54,7 +54,7 @@
 * [🏷️ Branch Naming Convention](./branch-naming)
 * [🧪 Testing Guide](https://github.com/dandalgatov/PathFinder/wiki/testing)
 * [👀 Code Review Process](./code-review)
-* [⚙️ Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
+* [⚙️ Simulator Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
 
 * [📐 Coding Standards](./coding-standards)
 * [🌳 Git Workflow](./coding-standards)
