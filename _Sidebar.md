@@ -13,20 +13,6 @@
 
 > 💡 Start here if you're new to the project
 
-<ul>
-<li><li/>
-<li><li/>
-
-</ul>
-
-[📖 Project Overview](./overview)
-[🏗️ Architecture](./architecture)
-[📜 Contributing Guidelines](./contributing)
-[🔑 Code of Conduct](./code-of-conduct)
-
-
-
-
 
 <details><summary>💻 Run Locally</summary>
 
@@ -54,6 +40,9 @@
 
 [🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
 
+[📖 Project Overview](./overview)
+
+[🏗️ Architecture](./architecture)
 
 
 * [📜 Contributing Guidelines](./contributing)
@@ -68,14 +57,8 @@
 * [⚙️ Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
 
 * [📐 Coding Standards](./coding-standards)
-* 🌳 Git Workflow
+* [🌳 Git Workflow](./coding-standards)
 
-```mermaid
-graph LR
-    A[Feature Branch] -->|PR| B[Development]
-    B -->|Release| C[Staging]
-    C -->|Deploy| D[Production]
-```
 ## 🔄 Development Cycle
 
 * [🎯 Sprint Planning](https://github.com/dandalgatov/PathFinder/wiki/sprint-planning)
