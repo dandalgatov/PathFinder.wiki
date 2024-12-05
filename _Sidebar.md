@@ -11,10 +11,11 @@
 
 ## 🚀 Getting Started
 
-> 💡 Start here if you're new to the project
 
 
-<details><summary>💻 Run Locally</summary>
+[📖 Project Overview](./overview)
+
+<details open><summary>💻 Run Locally</summary>
 
 * [🍏 Apple Expo+Simulator ](https://github.com/dandalgatov/PathFinder/wiki/config)
 * [🍏 Apple X-Code ](https://github.com/dandalgatov/PathFinder/wiki/config)
@@ -22,7 +23,7 @@
 
 </details>
 
-<details><summary>📱 Run On Device</summary>
+<details open><summary>📱 Run On Device</summary>
 
 * [🛬 iOS Testflight](https://github.com/dandalgatov/PathFinder/wiki/local-env)
 * [🤖 Android SDK](https://github.com/dandalgatov/PathFinder/wiki/config)
@@ -32,32 +33,32 @@
 </details>
 
 
-<details><summary>🏗️ Project Structure</summary>
-
-* [🪺 Just-Crossed-App](https://github.com/dandalgatov/PathFinder/wiki/local-env)
-
-</details>
-
-[🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
-
-[📖 Project Overview](./overview)
-
-[🏗️ Architecture](./architecture)
 
 
-* [📜 Contributing Guidelines](./contributing)
-* [🔑 Code of Conduct](https://github.com/dandalgatov/PathFinder/wiki/code-of-conduct)
+
+
 
 ## 👩‍💻 Development Hub
 
 
-* [🏷️ Branch Naming Convention](./branch-naming)
-* [🧪 Testing Guide](https://github.com/dandalgatov/PathFinder/wiki/testing)
-* [👀 Code Review Process](./code-review)
+[🏷️ Branch Naming Convention](./branch-naming)
+
+[🧪 Testing Guide](https://github.com/dandalgatov/PathFinder/wiki/testing)
+
+[👀 Code Review Process](./code-review)
+
 * [⚙️ Simulator Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
 
-* [📐 Coding Standards](./coding-standards)
-* [🌳 Git Workflow](./coding-standards)
+[🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
+
+[📐 Coding Standards](./coding-standards)
+
+[🌳 Git Workflow](./coding-standards)
+
+[📜 Contributing Guidelines](./contributing)
+
+[🔑 Code of Conduct](https://github.com/dandalgatov/PathFinder/wiki/code-of-conduct)
+
 
 ## 🔄 Development Cycle
 
