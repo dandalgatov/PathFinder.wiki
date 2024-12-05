@@ -40,27 +40,7 @@
 
 ## 👩‍💻 Development Hub
 
-
-[🏷️ Branch Naming Convention](./branch-naming)
-
-[🧪 Testing Guide](https://github.com/dandalgatov/PathFinder/wiki/testing)
-
-[👀 Code Review Process](./code-review)
-
-* [⚙️ Simulator Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
-
-[🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
-
-[📐 Coding Standards](./coding-standards)
-
-[🌳 Git Workflow](./coding-standards)
-
-[📜 Contributing Guidelines](./contributing)
-
-[🔑 Code of Conduct](https://github.com/dandalgatov/PathFinder/wiki/code-of-conduct)
-
-
-## 🔄 Development Cycle
+<details><summary>🔄 Development Cycle</summary>
 
 * [🎯 Sprint Planning](https://github.com/dandalgatov/PathFinder/wiki/sprint-planning)
 * [💻 Development](https://github.com/dandalgatov/PathFinder/wiki/development)
@@ -68,9 +48,32 @@
 * [🧪 Testing](https://github.com/dandalgatov/PathFinder/wiki/testing)
 * [🚀 Deployment](https://github.com/dandalgatov/PathFinder/wiki/deployment)
 
+</details>
+
+<details><summary>🏷️ Labeling Convention</summary>
+
+* [📧 Branch Name](https://github.com/dandalgatov/PathFinder/wiki/sprint-planning)
+* [📝 Commit Message](https://github.com/dandalgatov/PathFinder/wiki/development)
+* [📬 Merge Request](https://github.com/dandalgatov/PathFinder/wiki/code-review)
+
+</details>
+
+
+[🌳 Git Workflow](./coding-standards)
+[📜 Contributing Guidelines](./contributing)
+[🧪 Testing Guidelines](https://github.com/dandalgatov/PathFinder/wiki/testing)
+[👀 Code Review Process](./code-review)
+
+
+
+* [⚙️ Simulator Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
+* [🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
+* [📐 Coding Standards](./coding-standards)
+*[🔑 Code of Conduct](https://github.com/dandalgatov/PathFinder/wiki/code-of-conduct)
+
+
 
 ## 📖 Technical Docs
-
 
 * [☁️ Infrastructure](./architecture)
 * [☁️ AWS](./architecture)
@@ -81,6 +84,8 @@
 * [⚙️ Configuration Guide](./config-files)
 
 ## 🧪 Testing Suite
+Code Coverage
+![Coverage](https://progress-bar.dev/88/)
 
 * [🎯 Testing Strategy](./testing-strategy)
 * [🔬 Unit Testing Guide](./unit-testing)
@@ -257,19 +262,7 @@ graph LR
 
 </div>
 
-### 📡 Available Endpoints
-<details>
-<summary style="margin-left: 20px;">View Endpoints</summary>
 
-```typescript
-GET    /api/v2/users     // List users
-POST   /api/v2/users     // Create user
-GET    /api/v2/users/:id // Get user
-PUT    /api/v2/users/:id // Update user
-DELETE /api/v2/users/:id // Delete user
-```
-
-</details>
 </details>
 
 <!-- SECTION: Infrastructure -->
@@ -293,69 +286,12 @@ graph TD
 | 📦 Cache | [![Status](https://img.shields.io/badge/status-online-success)](./cache-status) | 99.95% |
 
 </details>
-
-<!-- SECTION: Team Resources -->
-<details>
-<summary><h2>👥 Team</h2></summary>
-
-### 🎯 Sprint Status
-<!-- Progress bars using pure markdown -->
-Sprint Progress
-![Progress](https://progress-bar.dev/75/)
-
-Code Coverage
-![Coverage](https://progress-bar.dev/88/)
-
-### 👥 Team Members
-<table>
-<tr>
-<td align="center">
-<a href="./team/alice">
-<img src="./assets/avatars/alice.png" width="50"><br>
-<sub><b>Alice</b></sub><br>
-<sub>Lead Dev</sub>
-</a>
-</td>
-<td align="center">
-<a href="./team/bob">
-<img src="./assets/avatars/bob.png" width="50"><br>
-<sub><b>Bob</b></sub><br>
-<sub>Backend</sub>
-</a>
-</td>
-<td align="center">
-<a href="./team/charlie">
-<img src="./assets/avatars/charlie.png" width="50"><br>
-<sub><b>Charlie</b></sub><br>
-<sub>Frontend</sub>
-</a>
-</td>
-</tr>
-</table>
-
 </details>
 
 ---
 
-<div align="center">
 
-<!-- Footer with additional resources -->
-[📖 Wiki Home](./home) | [📱 Mobile App](./mobile) | [🔧 Support](./support)
 
-<kbd>⌘/Ctrl + ↑</kbd> Scroll to top | <kbd>⌘/Ctrl + ←</kbd> Go back
-
-<sub>Last updated: December 2024 | [📝 Edit this page](./edit) | [🐛 Report issue](./issues)</sub>
-
-<!-- Theme Toggle -->
-<details>
-<summary>🎨 Theme</summary>
-<div align="left">
-
-* [☀️ Light](./theme/light)
-* [🌙 Dark](./theme/dark)
-* [🎨 Custom](./theme/custom)
-
-</div>
 </details>
 
 </div>
