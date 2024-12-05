@@ -1,7 +1,6 @@
 ![Project Logo](./assets/logo.png)
 
 [![Build Status](https://github.com/your-repo/badges/build.svg)](./builds)
-[[Coverage](https://github.com/your-repo/badges/coverage.svg)](./coverage)
 [![Last Update](https://github.com/your-repo/badges/update.svg)](./updates)
 [![Create Task](https://github.com/your-repo/badges/update.svg)](https://app.asana.com/0/1207826675944404/1207833042300808)
 
@@ -112,3 +111,228 @@
 [🔍 Search Wiki](./search)
 
 *Last updated: December 2024*
+
+<div align="center">
+
+![Project Logo](./assets/logo.png)
+
+# 🌟 Project Atlas
+
+[![Build Status](https://img.shields.io/github/workflow/status/your-org/project/CI)](./builds)
+[![Coverage](https://img.shields.io/codecov/c/github/your-org/project)](./coverage)
+[![Last Release](https://img.shields.io/github/v/release/your-org/project)](./releases)
+[![Contributors](https://img.shields.io/github/contributors/your-org/project)](./team)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](./license)
+
+[🔍 Quick Search](./search) | [📱 Mobile View](./mobile) | [🎨 Themes](./themes)
+
+</div>
+
+---
+
+<kbd>⌘ + K</kbd> or <kbd>Ctrl + K</kbd> to search
+
+---
+
+<!-- SECTION: Quick Access -->
+<details open>
+<summary><h2>⚡ Quick Access</h2></summary>
+
+|🔥 Popular|⏰ Recent|🌟 Favorites|
+|:--|:--|:--|
+|[🚀 Quick Start](./quick-start)|[📝 Latest Release Notes](./releases/latest)|[📌 Your Bookmarks](./bookmarks)|
+|[💻 Dev Setup](./dev-setup)|[📊 Sprint Board](./sprint)|[⭐ Starred Docs](./starred)|
+|[🐛 Report Bug](./bug-report)|[📈 Status Dashboard](./status)|[❤️ Most Used](./popular)|
+
+</details>
+
+<!-- SECTION: Getting Started -->
+<details>
+<summary><h2>🚀 Getting Started</h2></summary>
+
+> Essential resources for new team members
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="./onboarding"><br><img src="./assets/icons/onboarding.svg" width="32"><br><b>Onboarding Guide</b></a></td>
+<td width="33%" align="center"><a href="./setup"><br><img src="./assets/icons/setup.svg" width="32"><br><b>Setup Tutorial</b></a></td>
+<td width="33%" align="center"><a href="./first-task"><br><img src="./assets/icons/task.svg" width="32"><br><b>First Task</b></a></td>
+</tr>
+</table>
+
+### 📚 Core Documentation
+<!-- Collapsible subsection with custom styling -->
+<details>
+<summary style="margin-left: 20px;">Essential Guides</summary>
+
+> 💡 Start here if you're new to the project
+
+* [📖 Project Overview](./overview)
+* [🏗️ Architecture](./architecture)
+* [📜 Contributing Guidelines](./contributing)
+* [🔑 Code of Conduct](./code-of-conduct)
+
+</details>
+</details>
+
+<!-- SECTION: Development -->
+<details>
+<summary><h2>👩‍💻 Development</h2></summary>
+
+### 🛠️ Core Development
+<!-- Two-column layout using tables -->
+<table>
+<tr>
+<td>
+
+**Setup & Configuration**
+* [💻 Local Environment](./local-env)
+* [🔧 Tools Setup](./tools)
+* [⚙️ Configuration](./config)
+
+</td>
+<td>
+
+**Best Practices**
+* [📐 Coding Standards](./standards)
+* [🧪 Testing Guide](./testing)
+* [📝 Documentation](./docs)
+
+</td>
+</tr>
+</table>
+
+### 🌳 Git Workflow
+```mermaid
+graph LR
+    A[Feature Branch] -->|PR| B[Development]
+    B -->|Release| C[Staging]
+    C -->|Deploy| D[Production]
+```
+
+### 🔄 Development Cycle
+1. [🎯 Sprint Planning](./sprint-planning)
+2. [💻 Development](./development)
+3. [👀 Code Review](./code-review)
+4. [🧪 Testing](./testing)
+5. [🚀 Deployment](./deployment)
+
+</details>
+
+<!-- SECTION: API & Integration -->
+<details>
+<summary><h2>🔌 API & Integration</h2></summary>
+
+<div align="center">
+
+### 🔑 Quick API Reference
+
+[![API Status](https://img.shields.io/badge/API-Online-success)](./api-status)
+[![API Version](https://img.shields.io/badge/Version-v2.1-blue)](./api-versions)
+
+[📚 Full Documentation](./api-docs) | [🔑 Authentication](./auth) | [📊 Rate Limits](./rate-limits)
+
+</div>
+
+### 📡 Available Endpoints
+<details>
+<summary style="margin-left: 20px;">View Endpoints</summary>
+
+```typescript
+GET    /api/v2/users     // List users
+POST   /api/v2/users     // Create user
+GET    /api/v2/users/:id // Get user
+PUT    /api/v2/users/:id // Update user
+DELETE /api/v2/users/:id // Delete user
+```
+
+</details>
+</details>
+
+<!-- SECTION: Infrastructure -->
+<details>
+<summary><h2>☁️ Infrastructure</h2></summary>
+
+### 🏗️ System Architecture
+```mermaid
+graph TD
+    A[Client] -->|API| B[Load Balancer]
+    B --> C[Web Servers]
+    C --> D[Database]
+    C --> E[Cache]
+```
+
+### 📊 Status Dashboard
+| Service | Status | Uptime |
+|:--|:--|:--|
+| 🌐 API | [![Status](https://img.shields.io/badge/status-online-success)](./api-status) | 99.99% |
+| 💾 Database | [![Status](https://img.shields.io/badge/status-online-success)](./db-status) | 99.99% |
+| 📦 Cache | [![Status](https://img.shields.io/badge/status-online-success)](./cache-status) | 99.95% |
+
+</details>
+
+<!-- SECTION: Team Resources -->
+<details>
+<summary><h2>👥 Team</h2></summary>
+
+### 🎯 Sprint Status
+<!-- Progress bars using pure markdown -->
+Sprint Progress
+![Progress](https://progress-bar.dev/75/)
+
+Code Coverage
+![Coverage](https://progress-bar.dev/88/)
+
+### 👥 Team Members
+<table>
+<tr>
+<td align="center">
+<a href="./team/alice">
+<img src="./assets/avatars/alice.png" width="50"><br>
+<sub><b>Alice</b></sub><br>
+<sub>Lead Dev</sub>
+</a>
+</td>
+<td align="center">
+<a href="./team/bob">
+<img src="./assets/avatars/bob.png" width="50"><br>
+<sub><b>Bob</b></sub><br>
+<sub>Backend</sub>
+</a>
+</td>
+<td align="center">
+<a href="./team/charlie">
+<img src="./assets/avatars/charlie.png" width="50"><br>
+<sub><b>Charlie</b></sub><br>
+<sub>Frontend</sub>
+</a>
+</td>
+</tr>
+</table>
+
+</details>
+
+---
+
+<div align="center">
+
+<!-- Footer with additional resources -->
+[📖 Wiki Home](./home) | [📱 Mobile App](./mobile) | [🔧 Support](./support)
+
+<kbd>⌘/Ctrl + ↑</kbd> Scroll to top | <kbd>⌘/Ctrl + ←</kbd> Go back
+
+<sub>Last updated: December 2024 | [📝 Edit this page](./edit) | [🐛 Report issue](./issues)</sub>
+
+<!-- Theme Toggle -->
+<details>
+<summary>🎨 Theme</summary>
+<div align="left">
+
+* [☀️ Light](./theme/light)
+* [🌙 Dark](./theme/dark)
+* [🎨 Custom](./theme/custom)
+
+</div>
+</details>
+
+</div>
