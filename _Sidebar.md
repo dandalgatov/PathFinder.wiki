@@ -1,4 +1,5 @@
 ![Project Logo](./assets/logo.png)
+🔑📚
 
 [![Build Status](https://github.com/your-repo/badges/build.svg)](./builds)
 [![Last Update](https://github.com/your-repo/badges/update.svg)](./updates)
@@ -10,21 +11,85 @@
 
 ## 🚀 Getting Started
 
-* [🎯 Quick Start Guide](./quick-start)
-* [💻 Development Setup](./dev-setup)
-* [🏗️ Project Structure](./project-structure)
-* [📜 Contributing Guidelines](./contributing)
+> 💡 Start here if you're new to the project
 
+<ul>
+<li><li/>
+<li><li/>
+
+</ul>
+
+[📖 Project Overview](./overview)
+[🏗️ Architecture](./architecture)
+[📜 Contributing Guidelines](./contributing)
+[🔑 Code of Conduct](./code-of-conduct)
+
+
+
+
+
+<details><summary>💻 Run Locally</summary>
+
+* [🍏 Apple Expo+Simulator ](https://github.com/dandalgatov/PathFinder/wiki/config)
+* [🍏 Apple X-Code ](https://github.com/dandalgatov/PathFinder/wiki/config)
+* [🪟 Windows](https://github.com/dandalgatov/PathFinder/wiki/config)
+
+</details>
+
+<details><summary>📱 Run On Device</summary>
+
+* [🛬 iOS Testflight](https://github.com/dandalgatov/PathFinder/wiki/local-env)
+* [🤖 Android SDK](https://github.com/dandalgatov/PathFinder/wiki/config)
+* [[Play Store Build]](https://github.com/dandalgatov/PathFinder/wiki/local-env)
+* [[Apple Store Build]](https://github.com/dandalgatov/PathFinder/wiki/config)
+
+</details>
+
+
+<details><summary>🏗️ Project Structure</summary>
+
+* [🪺 Just-Crossed-App](https://github.com/dandalgatov/PathFinder/wiki/local-env)
+
+</details>
+
+[🐛 Report Bug](https://github.com/dandalgatov/PathFinder/wiki/bug-report)
+
+
+
+* [📜 Contributing Guidelines](./contributing)
+* [🔑 Code of Conduct](https://github.com/dandalgatov/PathFinder/wiki/code-of-conduct)
 
 ## 👩‍💻 Development Hub
 
-* [📐 Coding Standards](./coding-standards)
-* [🌳 Git Workflow](./git-workflow)
+
 * [🏷️ Branch Naming Convention](./branch-naming)
+* [🧪 Testing Guide](https://github.com/dandalgatov/PathFinder/wiki/testing)
 * [👀 Code Review Process](./code-review)
+* [⚙️ Configuration](https://github.com/dandalgatov/PathFinder/wiki/config)
+
+* [📐 Coding Standards](./coding-standards)
+* 🌳 Git Workflow
+
+```mermaid
+graph LR
+    A[Feature Branch] -->|PR| B[Development]
+    B -->|Release| C[Staging]
+    C -->|Deploy| D[Production]
+```
+## 🔄 Development Cycle
+
+* [🎯 Sprint Planning](https://github.com/dandalgatov/PathFinder/wiki/sprint-planning)
+* [💻 Development](https://github.com/dandalgatov/PathFinder/wiki/development)
+* [👀 Code Review](https://github.com/dandalgatov/PathFinder/wiki/code-review)
+* [🧪 Testing](https://github.com/dandalgatov/PathFinder/wiki/testing)
+* [🚀 Deployment](https://github.com/dandalgatov/PathFinder/wiki/deployment)
+
 
 ## 📖 Technical Docs
 
+
+* [☁️ Infrastructure](./architecture)
+* [☁️ AWS](./architecture)
 * [🏛️ Architecture Overview](./architecture)
 * [🔌 API Documentation](./api-docs)
 * [💾 Database Schema](./database)
@@ -44,6 +109,8 @@
 * [⚡ CI/CD Pipeline](./ci-cd)
 * [📦 Release Process](./releases)
 * [✅ Production Checklist](./prod-checklist)
+
+
 
 ## 📊 Operations
 
@@ -94,6 +161,7 @@
 [![Last Release](https://img.shields.io/github/v/release/your-org/project)](./releases)
 [![Contributors](https://img.shields.io/github/contributors/your-org/project)](./team)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./license)
+[![Status](https://img.shields.io/badge/status-online-success)](./api-status) 
 
 [🔍 Quick Search](./search) | [📱 Mobile View](./mobile) | [🎨 Themes](./themes)
 
@@ -109,11 +177,11 @@
 <details open>
 <summary><h2>⚡ Quick Access</h2></summary>
 
-|🔥 Popular|⏰ Recent|🌟 Favorites|
+||||
 |:--|:--|:--|
-|[🚀 Quick Start](./quick-start)|[📝 Latest Release Notes](./releases/latest)|[📌 Your Bookmarks](./bookmarks)|
-|[💻 Dev Setup](./dev-setup)|[📊 Sprint Board](./sprint)|[⭐ Starred Docs](./starred)|
-|[🐛 Report Bug](./bug-report)|[📈 Status Dashboard](./status)|[❤️ Most Used](./popular)|
+|[](./quick-start)|[📝 Latest Release Notes](./releases/latest)|[](./bookmarks)|
+|[](./dev-setup)|[📊 Sprint Board](./sprint)|[](./starred)|
+|[](./bug-report)|[📈 Status Dashboard](./status)|[](./popular)|
 
 </details>
 
@@ -199,7 +267,7 @@ graph LR
 ### 🔑 Quick API Reference
 
 [![API Status](https://img.shields.io/badge/API-Online-success)](./api-status)
-[![API Version](https://img.shields.io/badge/Version-v2.1-blue)](./api-versions)
+[![API Version](https://img.shields.io/badge/Version-v2.15-blue)](./api-versions)
 
 [📚 Full Documentation](./api-docs) | [🔑 Authentication](./auth) | [📊 Rate Limits](./rate-limits)
 
